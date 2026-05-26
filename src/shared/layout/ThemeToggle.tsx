@@ -1,0 +1,13 @@
+import { Moon, Sun } from "lucide-react";
+import { Button } from "../../app/components/ui/button";
+import { useTheme } from "../hooks/useTheme";
+
+export function ThemeToggle() {
+  const { theme, toggle } = useTheme();
+  const isDark = theme === "dark";
+  return (
+    <Button variant="ghost" size="icon" onClick={toggle} aria-label="Переключить тему">
+      {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+    </Button>
+  );
+}

@@ -1,0 +1,10 @@
+services:
+  employee-portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: employee-portal
+    ports:
+      - "1111:82"
+    restart: unless-stopped
+
