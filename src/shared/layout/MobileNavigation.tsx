@@ -5,14 +5,14 @@ import { cn } from "../../app/components/ui/utils";
 export function MobileNavigation() {
   return (
     <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t bg-card">
-      <ul className="grid grid-cols-8">
+      <ul className="flex w-full">
         {navItems.map(({ to, label, icon: Icon }) => (
-          <li key={to}>
+          <li key={to} className="flex-1 min-w-0">
             <NavLink
               to={to}
               className={({ isActive }) =>
                 cn(
-                  "flex flex-col items-center justify-center py-2 gap-1 text-[10px]",
+                  "flex w-full flex-col items-center justify-center py-2 gap-1 text-[10px]",
                   isActive ? "text-primary" : "text-muted-foreground"
                 )
               }
