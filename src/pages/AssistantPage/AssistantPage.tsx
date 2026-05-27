@@ -64,7 +64,7 @@ export function AssistantPage() {
   };
 
   return (
-    <div className="h-full flex flex-col max-w-4xl mx-auto">
+    <div className="h-full min-h-0 flex flex-col max-w-4xl mx-auto">
       <PageTitle
         title="AI ассистент"
         description="Спросите про сотрудников, отделы, посещаемость, расписание или компанию"
@@ -76,9 +76,9 @@ export function AssistantPage() {
         }
       />
 
-      <Card className="flex-1 flex flex-col overflow-hidden">
-        <CardContent className="p-0 flex-1 flex flex-col">
-          <div ref={scrollRef} className="flex-1 overflow-y-auto p-4 md:p-6 space-y-4">
+      <Card className="flex-1 min-h-0 flex flex-col overflow-hidden">
+        <CardContent className="p-0 flex-1 min-h-0 flex flex-col">
+          <div ref={scrollRef} className="flex-1 min-h-0 overflow-y-auto p-4 md:p-6 space-y-4">
             {messages.map((m) => (
               <MessageBubble key={m.id} message={m} />
             ))}
