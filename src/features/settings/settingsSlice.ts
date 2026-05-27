@@ -4,7 +4,7 @@ import type { UiSettings } from "../../shared/types";
 const initialState: UiSettings & { saveStatus: "idle" | "success" } = {
   theme: "light",
   language: "ru",
-  fontSize: "md",
+  fontSize: "sm",
   density: "standard",
   notifications: {
     email: true,

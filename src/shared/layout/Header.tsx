@@ -45,6 +45,8 @@ export function Header() {
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={() => navigate("/profile")}>Мой профиль</DropdownMenuItem>
             <DropdownMenuItem onClick={() => navigate("/settings")}>Настройки</DropdownMenuItem>
+            <DropdownMenuItem onClick={() => navigate("/spec")}>Техзадание</DropdownMenuItem>
+            <DropdownMenuItem onClick={() => navigate("/presentation")}>Презентация</DropdownMenuItem>
             <DropdownMenuSeparator />
             <DropdownMenuItem
               onClick={() => {

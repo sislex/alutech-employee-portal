@@ -6,7 +6,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite",
-    "start:docker": "docker-compose up --build -d"
+    "start:docker": "docker compose up --build -d"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
